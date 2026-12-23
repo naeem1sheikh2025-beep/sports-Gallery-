@@ -1,0 +1,30 @@
+{
+  "id": "/malik",
+  "name": "Sports Gallery Malik",
+  "short_name": "SG Malik",
+  "lang": "bn",
+  "start_url": "/malik",
+  "display": "standalone",
+  "description": "অর্ডার, পণ্য ও স্টক সামলান",
+  "background_color": "#101a3d",
+  "theme_color": "#101a3d",
+  "icons": [
+    {
+      "src": "icon-malik-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-malik-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icon-malik-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "scope": "/malik"
+}

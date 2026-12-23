@@ -1,0 +1,9 @@
+{
+  "id": "/", "name": "Sports Gallery", "short_name": "Sports Gallery", "lang": "bn", "start_url": "/", "display": "standalone",
+  "description": "খেলার সব জিনিস এক দোকানে", "background_color": "#1446c8", "theme_color": "#1446c8",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

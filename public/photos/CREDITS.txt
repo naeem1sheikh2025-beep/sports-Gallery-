@@ -1,0 +1,15 @@
+Sample photos. Replace them with photos of the shop's own goods.
+Brand names seen in the photos belong to their owners, who have no link to this shop.
+
+All photos except the three below:
+  Amazon Berkeley Objects dataset. Images credit: Amazon.com.
+  Dataset: Matthieu Guillaumin, Thomas Dideriksen, Kenan Deng, Himanshu Arora (Amazon.com), Jasmine Collins and Jitendra Malik (UC Berkeley).
+  https://amazon-berkeley-objects.s3.amazonaws.com/index.html
+  Licence: CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+
+boot.jpg: "Adidas F10's" by Kieran Clarke, https://www.flickr.com/photos/goonerpower/9222355673
+shuttle.jpg: photo by Karlis Dambrans, https://www.flickr.com/photos/janitors/14514776829
+chess.jpg: "Chess Set" by Emma Jane Hogbin Westby, https://www.flickr.com/photos/emmajane/6817671955
+  Licence for these three: CC BY 2.0, https://creativecommons.org/licenses/by/2.0/
+
+Changes: cropped, resized and placed on a white or clear background.
